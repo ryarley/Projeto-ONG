@@ -1,0 +1,64 @@
+:root{
+  --primario:#1b6ca8;
+  --fundo:#f7f7f7;
+  --texto:#222;
+  --branco:#fff;
+  --container-width:1100px;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  color:var(--texto);
+  background:var(--fundo);
+  line-height:1.4;
+}
+.container{
+  max-width:var(--container-width);
+  margin:0 auto;
+  padding:1rem;
+}
+.site-header{
+  background:var(--branco);
+  border-bottom:1px solid #e6e6e6;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+.site-header .container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+.logo{height:48px}
+.nav{list-style:none;margin:0;padding:0;display:flex;gap:0.75rem}
+.nav a{text-decoration:none;color:var(--texto);padding:0.5rem 0.6rem;border-radius:6px}
+.nav a:hover{background:#f0f0f0}
+
+.hero{background:linear-gradient(90deg, rgba(27,108,168,0.08), rgba(27,108,168,0.02));padding:2rem 0;border-bottom:1px solid #eaeaea}
+.hero h1{margin:0 0 0.5rem;font-size:2rem}
+.lead{margin:0 0 1rem;color:#333}
+
+h1,h2,h3{color:var(--primario)}
+.projeto{background:var(--branco);padding:1rem;margin:1rem 0;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,0.03)}
+.projeto img{max-width:100%;height:auto;border-radius:6px;margin-top:0.75rem}
+
+form{background:var(--branco);padding:1rem;border-radius:8px;box-shadow:0 1px 2px rgba(0,0,0,0.03)}
+label{display:block;margin-top:0.6rem;font-weight:600}
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"], select{
+  width:100%;padding:0.6rem;margin-top:0.25rem;border:1px solid #dcdcdc;border-radius:6px;background:#fff
+}
+fieldset{border:1px solid #e6e6e6;padding:0.8rem;border-radius:8px;margin-bottom:0.75rem}
+legend{font-weight:700;padding:0 0.5rem}
+.acoes{display:flex;gap:0.6rem;justify-content:flex-start;margin-top:0.8rem}
+
+.btn{display:inline-block;padding:0.6rem 1rem;background:var(--primario);color:var(--branco);text-decoration:none;border-radius:8px;border:none;cursor:pointer}
+.btn-secundario{background:#eee;color:#333}
+
+.site-footer{background:#fafafa;border-top:1px solid #eee;padding:1rem 0;margin-top:1rem;text-align:center;font-size:0.95rem}
+@media(min-width:720px){
+  .nav{gap:1rem}
+  .hero{padding:3rem 0}
+  .hero h1{font-size:2.4rem}
+}
