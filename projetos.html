@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Futuro Seguro — Projetos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav aria-label="Navegação principal">
+        <ul class="nav">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Projetos Sociais</h1>
+
+    <article class="projeto" aria-labelledby="projeto1-title">
+      <h2 id="projeto1-title">Reforço Escolar Comunitário</h2>
+      <p>Oferecemos reforço em matemática, português e ciências para crianças de 6 a 16 anos, garantindo apoio escolar e acompanhamento pedagógico.</p>
+      <img src="imagens/reforco-escolar.jpg" alt="Aula de reforço escolar na comunidade">
+    </article>
+
+    <article class="projeto" aria-labelledby="projeto2-title">
+      <h2 id="projeto2-title">Oficinas de Arte e Esporte</h2>
+      <p>Oficinas gratuitas (teatro, música, grafite, futebol) para ocupar o tempo livre de crianças e adolescentes com atividades saudáveis e criativas.</p>
+      <img src="imagens/oficina-arte.jpg" alt="Crianças em oficina de música">
+    </article>
+
+    <article class="projeto" aria-labelledby="projeto3-title">
+      <h2 id="projeto3-title">Programa de Apoio às Famílias</h2>
+      <p>Apoio psicológico, orientação jurídica e capacitação profissional para familiares — reduzindo vulnerabilidades que aumentam o risco de recrutamento para o tráfico.</p>
+      <img src="imagens/apoio-familias.jpg" alt="Encontro de apoio a famílias na comunidade">
+    </article>
+
+    <aside class="como-doar" aria-labelledby="doar-title">
+      <h3 id="doar-title">Como doar</h3>
+      <p>Doe materiais (cadernos, roupas, bolas, instrumentos), tempo (voluntariado) ou recursos financeiros. Acesse a página de cadastro para se voluntariar.</p>
+      <a class="btn" href="cadastro.html">Quero Doar / Voluntariar</a>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="ano2"></span> Futuro Seguro — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano2').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
